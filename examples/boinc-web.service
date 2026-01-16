@@ -1,0 +1,30 @@
+[Unit]
+Description=BOINC Web Dashboard
+After=network.target boinc-client.service
+
+[Service]
+# Update these paths to match your installation:
+# - If installed via pip: use 'boinc-web' command
+# - If installed from source: use 'python -m boinc_monitor'
+# - If manual installation: use full path to Python script
+
+# Option 1: Using installed command (recommended)
+ExecStart=/usr/bin/boinc-web
+
+# Option 2: Using Python module
+# ExecStart=/usr/bin/python3 -m boinc_monitor
+
+# Option 3: Using direct script (if not installed as package)
+# ExecStart=/usr/bin/python3 /path/to/boinc_monitor/__main__.py
+
+# Optional: Set environment variables
+# Environment="BOINC_DATA_DIR=/var/lib/boinc"
+# Environment="BOINC_CONFIG_DIR=/etc"
+# Environment="BOINC_MONITOR_CONFIG=/etc/boinc-monitor.conf"
+
+Restart=always
+RestartSec=10
+User=root
+
+[Install]
+WantedBy=multi-user.target

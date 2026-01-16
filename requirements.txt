@@ -1,0 +1,45 @@
+# BOINC Web Dashboard - Python Dependencies
+# 
+# Installation:
+#   pip install -r requirements.txt
+#   OR on Debian/Ubuntu (some packages):
+#   apt install python3-flask python3-requests
+
+# Web Framework
+Flask>=2.0.0,<3.0.0
+
+# HTTP Requests (for Discord webhooks)
+requests>=2.25.0
+
+# Performance & Caching
+flask-caching>=2.0.0
+
+# WebSocket Support
+flask-socketio>=5.0.0
+python-socketio>=5.0.0
+
+# Rate Limiting
+flask-limiter>=3.0.0
+
+# Input Validation
+marshmallow>=3.0.0
+
+# Database Migrations
+alembic>=1.0.0
+
+# Testing (optional, for development)
+pytest>=7.0.0
+pytest-flask>=1.2.0
+pytest-mock>=3.0.0
+
+# API Documentation (optional)
+flask-restx>=1.0.0
+
+# Note: The following are standard library modules and don't need to be installed:
+# - sqlite3 (standard library)
+# - subprocess (standard library)
+# - os, re, time, shutil (standard library)
+# - xml.etree.ElementTree (standard library)
+# - logging, logging.handlers (standard library)
+# - functools (standard library)
+# - json, datetime (standard library)

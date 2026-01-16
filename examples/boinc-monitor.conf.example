@@ -1,0 +1,24 @@
+# BOINC Web Dashboard Configuration File
+# Copy this file to /etc/boinc-monitor.conf and customize
+
+# Required: Admin credentials for web dashboard
+ADMIN_USER=admin
+ADMIN_PASS=CHANGE_ME
+
+# Optional: Alert thresholds
+# GPU temperature threshold in Celsius (0-150)
+GPU_TEMP_THRESHOLD=75.0
+
+# CPU temperature threshold in Celsius (0-150)
+CPU_TEMP_THRESHOLD=80.0
+
+# Minimum RAC (Recent Average Credit) threshold for alerts
+RAC_FLOOR=500.0
+
+# Optional: Discord webhook URL for alerts
+# Format: https://discord.com/api/webhooks/WEBHOOK_ID/WEBHOOK_TOKEN
+# DISCORD_WEBHOOK=https://discord.com/api/webhooks/...
+
+# Optional: Electricity price per kWh (0-10)
+# Used for cost calculations
+KWH_PRICE=0.12
