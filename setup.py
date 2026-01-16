@@ -27,7 +27,7 @@ setup(
     long_description=read_readme(),
     long_description_content_type='text/markdown',
     author='BOINC Web Dashboard Contributors',
-    url='https://github.com/yourusername/boinc-web-dashboard',
+    url='https://github.com/adampaulsen/boinc-web-dashboard',
     packages=find_packages(exclude=['tests', 'tests.*']),
     include_package_data=True,
     package_data={
