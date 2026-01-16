@@ -6,7 +6,7 @@ Thank you for your interest in contributing to BOINC Web Dashboard! This documen
 
 ### Reporting Bugs
 
-1. Check if the bug has already been reported in [Issues](https://github.com/yourusername/boinc-web-dashboard/issues)
+1. Check if the bug has already been reported in [Issues](https://github.com/adampaulsen/boinc-web-dashboard/issues)
 2. If not, create a new issue with:
    - Clear title and description
    - Steps to reproduce

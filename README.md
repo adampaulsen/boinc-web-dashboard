@@ -38,7 +38,7 @@ pip install boinc-web-dashboard
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/boinc-web-dashboard.git
+git clone https://github.com/adampaulsen/boinc-web-dashboard.git
 cd boinc-web-dashboard
 
 # Install dependencies
@@ -52,7 +52,7 @@ pip install -e .
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/boinc-web-dashboard.git
+git clone https://github.com/adampaulsen/boinc-web-dashboard.git
 cd boinc-web-dashboard
 
 # Install dependencies
@@ -178,7 +178,7 @@ See the [full API documentation](docs/DEVELOPER_CONTEXT.md#6-api-reference) for 
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/boinc-web-dashboard.git
+git clone https://github.com/adampaulsen/boinc-web-dashboard.git
 cd boinc-web-dashboard
 
 # Create virtual environment
@@ -229,7 +229,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## Support
 
-- **Issues**: https://github.com/yourusername/boinc-web-dashboard/issues
+- **Issues**: https://github.com/adampaulsen/boinc-web-dashboard/issues
 - **Documentation**: See `docs/DEVELOPER_CONTEXT.md` for detailed documentation
 
 ## Changelog
